@@ -3,7 +3,7 @@
 ![portada](https://github.com/raquelgalan/2020-2021-LTAW-Practicas/raw/main/P0/wiki/portada.png)
 
 # Índice de contenido:
-* Breve CV
+* [Breve CV](https://github.com/raquelgalan/2020-2021-LTAW-Practicas/wiki#breve-cv)
 * Descripción técnica de mi equipo
 
 
