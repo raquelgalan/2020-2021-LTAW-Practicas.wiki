@@ -17,3 +17,6 @@ La wiki se hará usando Markdown. La página principal deberá incluir los sigui
 * Texto en negrita y en cursiva
 * Al menos una tabla
 
+
+
+![Licencia](https://github.com/raquelgalan/2020-2021-LTAW-Practicas/raw/main/P0/wiki/attribution-share-alike-creative-commons-license.png)
