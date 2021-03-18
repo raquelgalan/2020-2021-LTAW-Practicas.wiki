@@ -1,4 +1,5 @@
 # Portada
+![portada](https://github.com/raquelgalan/2020-2021-LTAW-Practicas/raw/main/P0/wiki/portada.png)
 
 * Índice de contenido: Enlaces a las diferentes secciones de la página principal
 * Breve CV sobre ti (no pongas datos personales), pero sí puedes poner enlaces a tus redes sociales u otras páginas personales
