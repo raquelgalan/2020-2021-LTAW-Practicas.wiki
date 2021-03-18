@@ -4,10 +4,10 @@
 
 # Índice de contenido:
 * [Breve CV](https://github.com/raquelgalan/2020-2021-LTAW-Practicas/wiki#breve-cv)
-* Descripción técnica de mi equipo
-* Autor
-* Licencia
-* Enlaces importantes
+* [Description técnica de mi equipo](https://github.com/raquelgalan/2020-2021-LTAW-Practicas/wiki#descripción-técnica-de-mi-equipo)
+* [Autor](https://github.com/raquelgalan/2020-2021-LTAW-Practicas/wiki/Home/_edit#autor)
+* [Licencia](https://github.com/raquelgalan/2020-2021-LTAW-Practicas/wiki/Home/_edit#licencia)
+* [Enlaces importantes](https://github.com/raquelgalan/2020-2021-LTAW-Practicas/wiki/Home/_edit#enlaces-importantes-para-la-realización-de-las-prácticas)
 
 
 # Breve CV
@@ -17,21 +17,16 @@ Soy Raquel, estudiante de Ingeniería de Sistemas Audiovisuales y Multimedia. Es
 
 # Descripción técnica de mi equipo
 
-Enlaces a las diferentes secciones de la página principal
+ Hardware, S.O, periféricos...
 
-* Descripción técnica del equipo que estás usando para la realización de las prácticas: Hardware, S.O, periféricos...
 
-* Panel lateral índice, desde el que se irán poniendo los enlaces a las documentaciones de las prácticas
 * Enlaces: Recopilación de enlaces externos que consideres imporatntes, relacionados con la información contenida en esta página principal
-* Licencia: Para indicar las condiciones de uso del material incluido en la documentación. (Ej. yo en mis documentaciones utilizo la licencia libre CC-By-SA
+
 
 La wiki se hará usando Markdown. La página principal deberá incluir los siguientes elementos de Markdown:
 
-* Listas de items
-* Encabezados al menos a 2 niveles
-* Imágenes
-* Enlaces
-* Texto en negrita y en cursiva
+
+
 * Al menos una tabla
 
 # Autor
@@ -46,4 +41,4 @@ La wiki se hará usando Markdown. La página principal deberá incluir los sigui
 # Enlaces importantes para la realización de las prácticas
 1. [_Wiki de Obijuan_](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki)
 2. [_Visual Studio Code_](https://code.visualstudio.com)
-3. 
+3. [_Markdown_](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki/S1:-Lenguajes-de-marcado.-Markdown)
