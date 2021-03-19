@@ -5,7 +5,7 @@
 # Índice de contenido:
 * [Breve CV](https://github.com/raquelgalan/2020-2021-LTAW-Practicas/wiki#breve-cv)
 * [Description técnica de mi equipo](https://github.com/raquelgalan/2020-2021-LTAW-Practicas/wiki#descripción-técnica-de-mi-equipo)
-* [Autora](https://github.com/raquelgalan/2020-2021-LTAW-Practicas/wiki#autor)
+* [Autora](https://github.com/raquelgalan/2020-2021-LTAW-Practicas/wiki#autora)
 * [Licencia](https://github.com/raquelgalan/2020-2021-LTAW-Practicas/wiki#licencia)
 * [Enlaces importantes](https://github.com/raquelgalan/2020-2021-LTAW-Practicas/wiki#enlaces-importantes-para-la-realización-de-las-prácticas)
 
@@ -34,7 +34,7 @@ Soy Raquel, estudiante de Ingeniería de Sistemas Audiovisuales y Multimedia. Es
 
 
 
-# Autor
+# Autora
 
 [Raquel Galán Montes](https://github.com/raquelgalan)
 
@@ -44,6 +44,6 @@ Soy Raquel, estudiante de Ingeniería de Sistemas Audiovisuales y Multimedia. Es
 
 
 # Enlaces importantes para la realización de las prácticas
-1. [_Wiki de Obijuan_](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki)
+1. [_Wiki de LTAW Obijuan_](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki)
 2. [_Visual Studio Code_](https://code.visualstudio.com)
 3. [_Markdown_](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki/S1:-Lenguajes-de-marcado.-Markdown)
