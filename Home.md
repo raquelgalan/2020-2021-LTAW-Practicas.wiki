@@ -40,12 +40,12 @@ Soy Raquel, estudiante de Ingeniería de Sistemas Audiovisuales y Multimedia. Es
 
 ![Autora](https://github.com/raquelgalan/2020-2021-LTAW-Practicas/blob/main/P0/wiki/yo.png)
 
-# Licencia
-
-![Licencia](https://github.com/raquelgalan/2020-2021-LTAW-Practicas/raw/main/P0/wiki/attribution-share-alike-creative-commons-license.png)
-
-
 # Enlaces importantes para la realización de las prácticas
 1. [_Wiki de LTAW de Obijuan_](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki)
 2. [_Visual Studio Code_](https://code.visualstudio.com)
 3. [_Markdown_](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki/S1:-Lenguajes-de-marcado.-Markdown)
+
+# Licencia
+
+![Licencia](https://github.com/raquelgalan/2020-2021-LTAW-Practicas/raw/main/P0/wiki/attribution-share-alike-creative-commons-license.png)
+
