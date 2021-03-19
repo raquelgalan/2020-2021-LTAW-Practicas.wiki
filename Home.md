@@ -5,9 +5,9 @@
 # Índice de contenido:
 * [Breve CV](https://github.com/raquelgalan/2020-2021-LTAW-Practicas/wiki#breve-cv)
 * [Description técnica de mi equipo](https://github.com/raquelgalan/2020-2021-LTAW-Practicas/wiki#descripción-técnica-de-mi-equipo)
-* [Autora](https://github.com/raquelgalan/2020-2021-LTAW-Practicas/wiki/Home/_edit#autor)
-* [Licencia](https://github.com/raquelgalan/2020-2021-LTAW-Practicas/wiki/Home/_edit#licencia)
-* [Enlaces importantes](https://github.com/raquelgalan/2020-2021-LTAW-Practicas/wiki/Home/_edit#enlaces-importantes-para-la-realización-de-las-prácticas)
+* [Autora](https://github.com/raquelgalan/2020-2021-LTAW-Practicas/wiki/_edit#autor)
+* [Licencia](https://github.com/raquelgalan/2020-2021-LTAW-Practicas/wiki_edit#licencia)
+* [Enlaces importantes](https://github.com/raquelgalan/2020-2021-LTAW-Practicas/wiki/_edit#enlaces-importantes-para-la-realización-de-las-prácticas)
 
 
 # Breve CV
