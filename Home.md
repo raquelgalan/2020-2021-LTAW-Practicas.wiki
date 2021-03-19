@@ -7,7 +7,7 @@
 * [Description técnica de mi equipo](https://github.com/raquelgalan/2020-2021-LTAW-Practicas/wiki#descripción-técnica-de-mi-equipo)
 * [Autora](https://github.com/raquelgalan/2020-2021-LTAW-Practicas/wiki#autor)
 * [Licencia](https://github.com/raquelgalan/2020-2021-LTAW-Practicas/wiki#licencia)
-* [Enlaces importantes](https://github.com/raquelgalan/2020-2021-LTAW-Practicas/wiki/_edit#enlaces-importantes-para-la-realización-de-las-prácticas)
+* [Enlaces importantes](https://github.com/raquelgalan/2020-2021-LTAW-Practicas/wiki#enlaces-importantes-para-la-realización-de-las-prácticas)
 
 
 # Breve CV
