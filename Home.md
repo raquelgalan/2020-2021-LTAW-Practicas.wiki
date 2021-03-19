@@ -13,21 +13,26 @@
 # Breve CV
 Soy Raquel, estudiante de Ingeniería de Sistemas Audiovisuales y Multimedia. Este es mi [link](https://www.linkedin.com/in/raquel-galán-montes/) de linkedin.
 
-## Lenguajes
+## Lenguajes de Programación:
+* Ada
+* Python en GitHub
+* Picky
+* JavaScript
+* RISC-V
+* VHDL (sobre FPGA)
+
+### Desarrollo web:
+*  HTML
+*  CSS
+*  WebGL
 
 # Descripción técnica de mi equipo
 
- Hardware, S.O, periféricos...
+|         | Procesador | Sistema Operativo| RAM |
+|---------|-------|------|------|
+|  Hardware |   Intel Core i7 2,9 GHz   |   masOS Mojave Versión 10.14.6  |   8GHz | 
 
 
-* Enlaces: Recopilación de enlaces externos que consideres imporatntes, relacionados con la información contenida en esta página principal
-
-
-La wiki se hará usando Markdown. La página principal deberá incluir los siguientes elementos de Markdown:
-
-
-
-* Al menos una tabla
 
 # Autor
 
