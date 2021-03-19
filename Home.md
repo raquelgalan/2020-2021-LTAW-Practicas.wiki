@@ -30,7 +30,7 @@ Soy Raquel, estudiante de Ingeniería de Sistemas Audiovisuales y Multimedia. Es
 
 |         | Procesador | Sistema Operativo| RAM |
 |---------|-------|------|------|
-|  Hardware |   Intel Core i7 2,9 GHz   |   masOS Mojave Versión 10.14.6  |   8GHz | 
+|  **Hardware** |   Intel Core i7 2,9 GHz   |   masOS Mojave Versión 10.14.6  |   8GHz | 
 
 
 
