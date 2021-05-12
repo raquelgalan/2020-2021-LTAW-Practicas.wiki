@@ -2,7 +2,7 @@
 
 # **Documentación**
 
-* [Práctica 0](https://github.com/raquelgalan/2020-2021-LTAW-Practicas/wiki/Práctica-0)
+* [Práctica 0](https://github.com/raquelgalan/2020-2021-LTAW-Practicas/tree/main/P0)
 * [Práctica 1](https://github.com/raquelgalan/2020-2021-LTAW-Practicas/wiki/Práctica-1)
 * [Práctica 2](https://github.com/raquelgalan/2020-2021-LTAW-Practicas/wiki/Práctica-2)
 * [Práctica 3](https://github.com/raquelgalan/2020-2021-LTAW-Practicas/wiki/Práctica-3)
