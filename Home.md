@@ -11,7 +11,7 @@
 
 
 # Breve CV
-Soy Raquel, estudiante de Ingeniería de Sistemas Audiovisuales y Multimedia. Este es mi [link](https://www.linkedin.com/in/raquel-galán-montes/) de linkedin.
+Soy Raquel, estudiante de Ingeniería de Sistemas Audiovisuales y Multimedia. Este es mi [link](https://www.linkedin.com/in/raquel-galan-montes/) de linkedin.
 
 ## Lenguajes de Programación:
 * Ada
